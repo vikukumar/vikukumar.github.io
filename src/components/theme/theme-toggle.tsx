@@ -12,7 +12,7 @@ export function ThemeToggle() {
     <button
       type="button"
       className="inline-flex items-center gap-2 rounded-xl border border-border/70 bg-card/50 px-3 py-2 text-xs text-muted transition hover:bg-card hover:text-fg"
-      aria-label="Toggle theme"
+      aria-label={`Toggle theme ${preference}`}
       onClick={(e) => cyclePreference({ x: e.clientX, y: e.clientY })}
       title={`Theme: ${preference}`}
     >

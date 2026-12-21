@@ -32,12 +32,12 @@ export function ProjectsGrid() {
                     </div>
                     <div className="flex gap-2">
                       {p.links.repo && (
-                        <ButtonLink href={p.links.repo} variant="secondary" className="h-10 w-10 p-0 rounded-xl">
-                          <FaGithub size={18} className="text-white" />
+                        <ButtonLink href={p.links.repo} aria-label={`${p.title} source code`} variant="secondary" className="h-10 w-10 p-0 rounded-xl">
+                          <FaGithub size={18} className="text-fg" />
                         </ButtonLink>
                       )}
                       {p.links.demo && (
-                        <ButtonLink href={p.links.demo} variant="secondary" className="h-10 w-10 p-0 rounded-xl">
+                        <ButtonLink href={p.links.demo} aria-label={`${p.title} live demo`} variant="secondary" className="h-10 w-10 p-0 rounded-xl">
                           <FaArrowUpRightFromSquare size={16} className="text-brand" />
                         </ButtonLink>
                       )}
@@ -84,7 +84,7 @@ export function ProjectsGrid() {
                     <p className="mt-1 text-xs font-bold uppercase tracking-widest text-muted">{p.stack}</p>
                   </div>
                   {p.links.demo && (
-                    <ButtonLink href={p.links.demo} variant="secondary" className="h-10 w-10 p-0 rounded-xl">
+                    <ButtonLink href={p.links.demo} aria-label={`${p.title} live demo`} variant="secondary" className="h-10 w-10 p-0 rounded-xl">
                       <FaArrowUpRightFromSquare size={16} className="text-brand" />
                     </ButtonLink>
                   )}

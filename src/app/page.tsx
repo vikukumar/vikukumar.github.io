@@ -78,13 +78,13 @@ export default function HomePage() {
                   Download Resume
                 </ButtonLink>
                 <div className="flex gap-2">
-                  <ButtonLink href={PROFILE.links.github} variant="secondary" className="h-12 w-12 p-0">
-                    <FaGithub className="h-5 w-5 text-white" />
+                  <ButtonLink href={PROFILE.links.github} aria-label="GitHub profile" variant="secondary" className="h-12 w-12 p-0">
+                    <FaGithub className="h-5 w-5 text-fg" />
                   </ButtonLink>
-                  <ButtonLink href={PROFILE.links.linkedin} variant="secondary" className="h-12 w-12 p-0">
+                  <ButtonLink href={PROFILE.links.linkedin} aria-label="LinkedIn profile" variant="secondary" className="h-12 w-12 p-0">
                     <FaLinkedin className="h-5 w-5 text-[#0A66C2]" />
                   </ButtonLink>
-                  <ButtonLink href={`mailto:${PROFILE.email}`} variant="ghost" className="h-12 w-12 p-0">
+                  <ButtonLink href={`mailto:${PROFILE.email}`} aria-label="Send an email" variant="ghost" className="h-12 w-12 p-0">
                     <Mail className="h-5 w-5 text-brand" />
                   </ButtonLink>
                 </div>
@@ -193,7 +193,7 @@ export default function HomePage() {
               <h3 className="text-xl font-bold">Certifications</h3>
               <ul className="mt-6 grid gap-4">
                 {PROFILE.certifications.map((c) => (
-                  <RevealItem key={c} className="flex items-center gap-3 text-muted hover:text-fg transition-colors">
+                  <RevealItem as="li" key={c} className="flex items-center gap-3 text-muted hover:text-fg transition-colors">
                     <span className="h-1.5 w-1.5 rounded-full bg-brand" />
                     <span className="text-sm font-medium">{c}</span>
                   </RevealItem>
@@ -206,7 +206,7 @@ export default function HomePage() {
               <h3 className="text-xl font-bold">Awards & Highlights</h3>
               <ul className="mt-6 grid gap-4">
                 {PROFILE.awards.map((a) => (
-                  <RevealItem key={a} className="flex items-center gap-3 text-muted hover:text-fg transition-colors">
+                  <RevealItem as="li" key={a} className="flex items-center gap-3 text-muted hover:text-fg transition-colors">
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                     <span className="text-sm font-medium">{a}</span>
                   </RevealItem>
@@ -221,7 +221,7 @@ export default function HomePage() {
         <Reveal variant="scale">
           <Card className="p-8 bg-card/30 border-brand/5 overflow-hidden relative">
             <div className="absolute top-0 right-0 p-4 sm:p-8 text-brand/10">
-              <div className="text-6xl sm:text-8xl font-black">{PROFILE.education.years.split("-")[1]}</div>
+              <div className="text-6xl sm:text-8xl font-black">{PROFILE.education.years.split(/\s*[–-]\s*/).at(-1)}</div>
             </div>
             <div className="relative z-10">
               <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">

@@ -8,3 +8,7 @@ dist/
 # Local resume/source documents (not published)
 documents/
 public/Profile.pdf
+
+# Test output and generated build info
+test-results/
+tsconfig.tsbuildinfo

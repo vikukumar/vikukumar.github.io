@@ -1,5 +1,16 @@
 @import "tailwindcss";
 
+@theme inline {
+  --color-bg: rgb(var(--bg));
+  --color-fg: rgb(var(--fg));
+  --color-muted: rgb(var(--muted));
+  --color-card: rgb(var(--card));
+  --color-border: rgb(var(--border));
+  --color-brand: rgb(var(--brand));
+  --color-brand-secondary: rgb(var(--brand-secondary));
+  --color-brand-tertiary: rgb(var(--brand-tertiary));
+}
+
 :root {
   --bg: 7 9 17;
   --fg: 232 236 249;

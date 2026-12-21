@@ -4,12 +4,14 @@ export function ButtonLink({
   href,
   children,
   className,
-  variant = "primary"
+  variant = "primary",
+  "aria-label": ariaLabel
 }: {
   href: string;
   children: React.ReactNode;
   className?: string;
   variant?: "primary" | "secondary" | "ghost";
+  "aria-label"?: string;
 }) {
   const isExternal = /^https?:\/\//i.test(href);
   const styles =
@@ -22,6 +24,7 @@ export function ButtonLink({
   return (
     <a
       href={href}
+      aria-label={ariaLabel}
       target={isExternal ? "_blank" : undefined}
       rel={isExternal ? "noreferrer" : undefined}
       className={cn(

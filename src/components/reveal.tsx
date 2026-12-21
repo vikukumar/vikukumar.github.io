@@ -77,9 +77,18 @@ export function Reveal({
   );
 }
 
-export function RevealItem({ children, className }: { children: React.ReactNode; className?: string }) {
+export function RevealItem({
+  children,
+  className,
+  as = "div"
+}: {
+  children: React.ReactNode;
+  className?: string;
+  as?: "div" | "li";
+}) {
+  const Component = as === "li" ? motion.li : motion.div;
   return (
-    <motion.div
+    <Component
       className={className}
       variants={{
         initial: { opacity: 0, y: 20, filter: "blur(4px)" },
@@ -88,6 +97,6 @@ export function RevealItem({ children, className }: { children: React.ReactNode;
       transition={{ duration: 0.5, ease: "easeOut" }}
     >
       {children}
-    </motion.div>
+    </Component>
   );
 }

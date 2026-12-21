@@ -8,7 +8,7 @@ export default [
   ...tseslint.configs.recommended,
   {
     name: "app",
-    files: ["**/*.{js,jsx,ts,tsx}"],
+    files: ["**/*.{js,jsx,mjs,ts,tsx}"],
     languageOptions: {
       globals: {
         ...globals.browser,
@@ -23,6 +23,6 @@ export default [
     }
   },
   {
-    ignores: [".next/**", "out/**", "node_modules/**"]
+    ignores: [".next/**", "out/**", "node_modules/**", "test-results/**"]
   }
 ];
