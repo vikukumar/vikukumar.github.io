@@ -1,0 +1,14 @@
+<svg width="1000" height="110" viewBox="0 0 1000 110" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decorative footer banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" opacity="0.55" d="M0 55Q 250 15 500 45T 1000 25L 1000 110L 0 110 Z">
+    <animate attributeName="d" dur="20s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.2 0 0.2 1;0.2 0 0.2 1" values="M0 55Q 250 15 500 45T 1000 25L 1000 110L 0 110 Z;M0 35Q 250 60 500 30T 1000 50L 1000 110L 0 110 Z;M0 55Q 250 15 500 45T 1000 25L 1000 110L 0 110 Z"/>
+  </path>
+  <path fill="url(#bg)" d="M0 75Q 250 45 500 70T 1000 55L 1000 110L 0 110 Z">
+    <animate attributeName="d" dur="20s" begin="-10s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.2 0 0.2 1;0.2 0 0.2 1" values="M0 75Q 250 45 500 70T 1000 55L 1000 110L 0 110 Z;M0 60Q 250 85 500 60T 1000 75L 1000 110L 0 110 Z;M0 75Q 250 45 500 70T 1000 55L 1000 110L 0 110 Z"/>
+  </path>
+</svg>

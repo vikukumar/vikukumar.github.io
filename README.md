@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=220&section=header&text=Vikash%20Kumar&fontSize=56&fontColor=ffffff&animation=fadeIn&desc=AI%20Platform%20Engineer%20%E2%80%A2%20Cloud%20%26%20AI%20Consultant&descAlignY=68&descSize=20" alt="Vikash Kumar - AI Platform Engineer and Cloud & AI Consultant" width="100%"/>
+<img src=".github/assets/banner.svg" alt="Vikash Kumar - AI Platform Engineer and Cloud & AI Consultant" width="100%"/>
 
 <a href="https://vikukumar.github.io">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=800&lines=AI+Platform+Engineer+%40+Microsoft;Cloud+%26+AI+Consultant;Building+GenAI%2C+RAG+%26+agentic+platforms;Kubernetes+%E2%80%A2+API+gateways+%E2%80%A2+DevSecOps" alt="Typing animation: AI Platform Engineer at Microsoft, Cloud and AI Consultant, building GenAI, RAG and agentic platforms" />
@@ -155,7 +155,7 @@ I'm **Vikash Kumar**, an **AI Platform Engineer** and **Cloud & AI Consultant at
 <p align="center"><i>If you find my work useful, a ⭐ on the repositories means a lot!</i></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=110&section=footer" alt="Footer banner"/>
+  <img src=".github/assets/footer.svg" alt="Footer banner" width="100%"/>
 </p>
 
 ---

@@ -1,0 +1,31 @@
+<svg width="1000" height="220" viewBox="0 0 1000 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Vikash Kumar</title>
+  <desc id="desc">AI Platform Engineer and Cloud &amp; AI Consultant</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect width="1000" height="220" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .name { font: 700 56px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .role { font: 500 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .name, .role { animation: fadeIn 1.2s ease-in-out forwards; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .name, .role { animation: none; } }
+  </style>
+  <g clip-path="url(#round)">
+    <rect width="1000" height="220" fill="url(#bg)"/>
+    <path fill="#ffffff" opacity="0.14" d="M0 0L0 140Q 250 180 500 150T 1000 175L 1000 0 Z">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333;0.667;1" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" values="M0 0L0 140Q 250 180 500 150T 1000 175L 1000 0 Z;M0 0L0 165Q 250 180 500 160T 1000 150L 1000 0 Z;M0 0L0 185Q 250 155 500 185T 1000 150L 1000 0 Z;M0 0L0 140Q 250 180 500 150T 1000 175L 1000 0 Z"/>
+    </path>
+    <path fill="#ffffff" opacity="0.14" d="M0 0L0 155Q 250 200 500 170T 1000 180L 1000 0 Z">
+      <animate attributeName="d" dur="20s" begin="-10s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333;0.667;1" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" values="M0 0L0 155Q 250 200 500 170T 1000 180L 1000 0 Z;M0 0L0 170Q 250 140 500 140T 1000 160L 1000 0 Z;M0 0L0 165Q 250 145 500 170T 1000 185L 1000 0 Z;M0 0L0 155Q 250 200 500 170T 1000 180L 1000 0 Z"/>
+    </path>
+  </g>
+  <text class="name" x="500" y="110" text-anchor="middle" dominant-baseline="middle">Vikash Kumar</text>
+  <text class="role" x="500" y="162" text-anchor="middle" dominant-baseline="middle">AI Platform Engineer • Cloud &amp; AI Consultant</text>
+</svg>
